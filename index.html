@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kailas Uppe — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ── CANVAS BACKGROUND ── -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ── NAVBAR ── -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">KU<span class="dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certs</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle theme">
+          <i class="fas fa-moon" id="theme-icon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#about" class="mob-link">About</a>
+      <a href="#skills" class="mob-link">Skills</a>
+      <a href="#projects" class="mob-link">Projects</a>
+      <a href="#certificates" class="mob-link">Certs</a>
+      <a href="#contact" class="mob-link">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero">
+    <div class="hero-content reveal">
+      <div class="hero-badge">B.Tech CSE · 1st Year</div>
+      <div class="profile-ring">
+        <div class="profile-img-wrap">
+          <img src="profile.png - Copy.jpeg" alt="Profile Photo">
+        </div>
+        <div class="ring ring-1"></div>
+        <div class="ring ring-2"></div>
+      </div>
+      <h1 class="hero-name">Kailas Uppe</h1>
+      <p class="hero-title">
+        <span id="typed-text"></span><span class="cursor-blink">|</span>
+      </p>
+      <p class="hero-intro">
+        A passionate CS student who loves coding, building real-world projects,
+        and pushing the limits of what I can learn.
+      </p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+        <a href="#" class="btn btn-ghost" download>
+          <i class="fas fa-download"></i> Resume
+        </a>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-label reveal">About Me</div>
+      <h2 class="section-title reveal">Who I Am</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm <strong>Kailas Uppe</strong>, a first-year B.Tech Computer Science Engineering student
+            with a deep passion for coding and software development. I enjoy turning ideas into
+            working products and am constantly exploring new technologies.
+          </p>
+          <p>
+            My focus areas are <strong>web development</strong> and <strong>software engineering</strong>.
+            Every project I take on teaches me something new — and I'm only getting started.
+          </p>
+          <div class="about-chips">
+            <span class="chip">Web Development</span>
+            <span class="chip">Software Engineering</span>
+            <span class="chip">Problem Solving</span>
+            <span class="chip">Open Source</span>
+          </div>
+        </div>
+        <div class="about-stats reveal">
+          <div class="stat-card">
+            <span class="stat-num">1+</span>
+            <span class="stat-label">Year Coding</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">3+</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">1+</span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-label reveal">Expertise</div>
+      <h2 class="section-title reveal">My Skills</h2>
+      <div class="skills-grid">
+
+        <div class="skill-item reveal">
+          <div class="skill-header">
+            <span class="skill-name"><i class="fas fa-code"></i> C</span>
+            <span class="skill-pct">30%</span>
+          </div>
+          <div class="skill-bar-bg">
+            <div class="skill-bar-fill" data-width="30"></div>
+          </div>
+        </div>
+
+        <div class="skill-item reveal">
+          <div class="skill-header">
+            <span class="skill-name"><i class="fab fa-python"></i> Python</span>
+            <span class="skill-pct">50%</span>
+          </div>
+          <div class="skill-bar-bg">
+            <div class="skill-bar-fill" data-width="50"></div>
+          </div>
+        </div>
+
+        <div class="skill-item reveal">
+          <div class="skill-header">
+            <span class="skill-name"><i class="fab fa-git-alt"></i> Git &amp; GitHub</span>
+            <span class="skill-pct">25%</span>
+          </div>
+          <div class="skill-bar-bg">
+            <div class="skill-bar-fill" data-width="25"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-label reveal">Work</div>
+      <h2 class="section-title reveal">Projects</h2>
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-icon"><i class="fas fa-bus"></i></div>
+          <div class="project-tag">Systems Design</div>
+          <h3 class="project-title">Campus Transportation<br>Management System</h3>
+          <p class="project-desc">
+            A system designed to manage and optimize campus transportation efficiently —
+            covering scheduling, route management, and real-time tracking.
+          </p>
+          <div class="project-tech">
+            <span>Python</span><span>Data Structures</span><span>Algorithms</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-btn"><i class="fab fa-github"></i> Code</a>
+            <a href="#" class="proj-btn proj-btn-accent"><i class="fas fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CERTIFICATES ── -->
+  <section id="certificates" class="section">
+    <div class="container">
+      <div class="section-label reveal">Achievements</div>
+      <h2 class="section-title reveal">Certificates</h2>
+      <p class="section-sub reveal">Click any certificate to view full size.</p>
+      <div class="cert-grid">
+        <!-- Placeholder certificates — replace src with real images -->
+        <div class="cert-card reveal" data-src="cert1.jpeg">
+          <div class="cert-placeholder"><i class="fas fa-certificate"></i><span>Certificate 1</span></div>
+          <div class="cert-overlay"><i class="fas fa-magnifying-glass-plus"></i></div>
+        </div>
+        <div class="cert-card reveal" data-src="matlab.jpeg">
+          <div class="cert-placeholder"><i class="fas fa-certificate"></i><span>Certificate 2</span></div>
+          <div class="cert-overlay"><i class="fas fa-magnifying-glass-plus"></i></div>
+        </div>
+        <div class="cert-card reveal" data-src="modernai.jpeg">
+          <div class="cert-placeholder"><i class="fas fa-certificate"></i><span>Certificate 3</span></div>
+          <div class="cert-overlay"><i class="fas fa-magnifying-glass-plus"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CERTIFICATE MODAL ── -->
+  <div id="cert-modal" class="modal" role="dialog" aria-modal="true">
+    <button class="modal-close" id="modal-close"><i class="fas fa-xmark"></i></button>
+    <img id="modal-img" src="" alt="Certificate" />
+  </div>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-label reveal">Say Hello</div>
+      <h2 class="section-title reveal">Contact</h2>
+      <div class="contact-grid">
+        <a href="mailto:uppekailas@gmail.com" class="contact-card reveal">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <p class="contact-type">Email</p>
+            <p class="contact-value">uppekailas@gmail.com</p>
+          </div>
+        </a>
+        <a href="tel:7821953173" class="contact-card reveal">
+          <div class="contact-icon"><i class="fas fa-phone"></i></div>
+          <div>
+            <p class="contact-type">Phone</p>
+            <p class="contact-value">+91 7821953173</p>
+          </div>
+        </a>
+        <a href="https://github.com/" target="_blank" class="contact-card reveal">
+          <div class="contact-icon"><i class="fab fa-github"></i></div>
+          <div>
+            <p class="contact-type">GitHub</p>
+            <p class="contact-value">github.com/kailasuppe</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <p>Designed &amp; built by <strong>Kailas Uppe</strong> · 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
